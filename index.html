@@ -36,6 +36,15 @@ body.clients main ul.cl{opacity:1;visibility:visible;transition:opacity .25s eas
 .cta{display:flex;align-items:center;justify-content:center;gap:36px}
 @media (min-width:601px){ul.cl li svg[role=img]{height:7.57px!important}ul.cl li svg[aria-hidden]{width:1.86px!important;height:1.75px!important}ul.cl li{height:25.7px!important;gap:25.7px!important}}
 main figure{margin:calc((min(22.4svh,241px)*1.459 - min(35.50svh,381px)*1.3347)/2) 0!important}@media (max-width:600px){main figure{margin:calc((min(22.4svh,32vw)*1.459 - min(35.50svh,50.72vw)*1.3347)/2) 0!important}}
+@media (min-width:601px) and (max-height:500px){
+header{padding-top:8px!important}header>a[aria-label=Reflections]{padding:10px 0!important}
+.nav-clients{top:11px!important}
+main{padding-top:0!important;padding-bottom:0!important}
+main>.cta{margin-top:6px!important;transform:none!important}
+footer{padding:4px 40px 10px!important}
+main figure{width:calc((100svh - 132px)*0.749)!important;margin:0!important}
+main ul.cl{display:grid;grid-template-columns:auto auto;grid-template-rows:repeat(4,auto);grid-auto-flow:column;column-gap:64px}
+}
 </style>
 </head>
 <body>
